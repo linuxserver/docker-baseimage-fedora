@@ -19,7 +19,7 @@
 
 ------------------------------
 
-- [ ] I have read the [contributing](https://github.com/linuxserver/docker-baseimage-fedora/blob/44/.github/CONTRIBUTING.md) guideline and understand that I have made the correct modifications
+- [ ] I have read the [contributing](https://github.com/linuxserver/docker-baseimage-fedora/blob/45/.github/CONTRIBUTING.md) guideline and understand that I have made the correct modifications
 
 <!--- LLM disclosure: -->
 
