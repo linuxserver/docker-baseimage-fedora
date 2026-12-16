@@ -7,13 +7,13 @@ bash                               5.3.15-2.fc45                                
 busybox                            1:1.38.0-1.fc45                                    rpm     
 bzip2                              1.0.8-24.fc45                                      rpm     
 bzip2-libs                         1.0.8-24.fc45                                      rpm     
-ca-certificates                    2026.2.92_v9.0.319-2.fc45                          rpm     
+ca-certificates                    2026.2.94_v10.0.405-1.fc45                         rpm     
 catatonit                          0.2.1-6.fc45                                       rpm     
 coreutils                          9.11-6.fc45                                        rpm     
 coreutils-common                   9.11-6.fc45                                        rpm     
 cracklib                           2.10.3-2.fc45                                      rpm     
 crypto-policies                    20260713-2.gitc42da77.fc45                         rpm     
-curl                               8.21.0-12.fc45                                     rpm     
+curl                               8.21.0-13.fc45                                     rpm     
 cyrus-sasl-lib                     2.1.28-37.fc45                                     rpm     
 dnf5                               5.4.9.0-1.fc45                                     rpm     
 dnf5-plugins                       5.4.9.0-1.fc45                                     rpm     
@@ -32,7 +32,7 @@ fmt                                12.1.0-3.fc45                                
 gawk                               5.4.1-1.fc45                                       rpm     
 gdbm                               1:1.23-12.fc45                                     rpm     
 gdbm-libs                          1:1.23-12.fc45                                     rpm     
-glib2                              2.90.1-1.fc45                                      rpm     
+glib2                              2.90.2-1.fc45                                      rpm     
 glibc                              2.44-2.fc45                                        rpm     
 glibc-common                       2.44-2.fc45                                        rpm     
 glibc-minimal-langpack             2.44-2.fc45                                        rpm     
@@ -65,7 +65,7 @@ libcap                             2.78-2.fc45                                  
 libcap-ng                          1.0-1.fc45                                         rpm     
 libcbor                            0.14.0-3.fc45                                      rpm     
 libcom_err                         1.47.4-2.fc45                                      rpm     
-libcurl                            8.21.0-12.fc45                                     rpm     
+libcurl                            8.21.0-13.fc45                                     rpm     
 libdnf5                            5.4.9.0-1.fc45                                     rpm     
 libdnf5-cli                        5.4.9.0-1.fc45                                     rpm     
 libeconf                           0.7.9-4.fc45                                       rpm     
@@ -120,7 +120,7 @@ ngtcp2-crypto-ossl                 1.22.1-3.fc45                                
 npth                               1.8-5.fc45                                         rpm     
 oniguruma                          6.9.10-5.fc45                                      rpm     
 openldap                           2.6.16-1.fc45                                      rpm     
-openssl-libs                       1:4.0.3-1.fc45                                     rpm     
+openssl-libs                       1:4.0.4-1.fc45                                     rpm     
 p11-kit                            0.26.6-1.fc45                                      rpm     
 p11-kit-trust                      0.26.6-1.fc45                                      rpm     
 pam                                1.7.2-4.fc45                                       rpm     
@@ -151,9 +151,9 @@ tar                                2:1.35-10.fc45                               
 tpm2-tss                           4.2.3-1.fc45                                       rpm     
 tzdata                             2026f-1.fc45                                       rpm     
 util-linux-core                    2.42.4-1.fc45                                      rpm     
-vim-data                           2:9.2.1302-3.fc45                                  rpm     
-vim-minimal                        2:9.2.1302-3.fc45                                  rpm     
-which                              2.25-2.fc45                                        rpm     
+vim-data                           2:9.2.1514-1.fc45                                  rpm     
+vim-minimal                        2:9.2.1514-1.fc45                                  rpm     
+which                              2.26-1.fc45                                        rpm     
 xz                                 1:5.8.3-2.fc45                                     rpm     
 xz-libs                            1:5.8.3-2.fc45                                     rpm     
 zchunk-libs                        1.5.5-1.fc45                                       rpm     
