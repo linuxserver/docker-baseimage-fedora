@@ -7,7 +7,7 @@ bash                               5.3.9-3.fc44                                 
 busybox                            1:1.38.0-1.fc44                                    rpm     
 bzip2                              1.0.8-23.fc44                                      rpm     
 bzip2-libs                         1.0.8-23.fc44                                      rpm     
-ca-certificates                    2026.2.92_v9.0.319-2.fc44                          rpm     
+ca-certificates                    2026.2.94_v10.0.405-1.fc44                         rpm     
 catatonit                          0.2.1-5.fc44                                       rpm     
 coreutils                          9.10-5.fc44                                        rpm     
 coreutils-common                   9.10-5.fc44                                        rpm     
@@ -129,7 +129,7 @@ pcre2                              10.49-1.fc44                                 
 pcre2-syntax                       10.49-1.fc44                                       rpm     
 popt                               1.19-10.fc44                                       rpm     
 procps-ng                          4.0.6-1.fc44                                       rpm     
-publicsuffix-list-dafsa            20260116-1.fc44                                    rpm     
+publicsuffix-list-dafsa            20261213-1.fc44                                    rpm     
 readline                           8.3-4.fc44                                         rpm     
 rootfiles                          9.0-6.fc44                                         rpm     
 rpm                                6.0.2-1.fc44                                       rpm     
